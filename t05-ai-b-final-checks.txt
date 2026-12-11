@@ -1,0 +1,48 @@
+FINAL FROZEN RUN
+W01 PASS
+W02 FAIL The input did not match the regular expression /^5 /. Input:
+
+'5.0 °C'
+
+W03 FAIL The input did not match the regular expression /^6 /. Input:
+
+'6.0 °C'
+
+W04 FAIL The input did not match the regular expression /^6 /. Input:
+
+'6.0 °C'
+
+W05 FAIL The input did not match the regular expression /^6 /. Input:
+
+'6.0 °C'
+
+W06 FAIL The input did not match the regular expression /^6 /. Input:
+
+'6.0 °C'
+
+W07 FAIL The input did not match the regular expression /^6 /. Input:
+
+'6.0 °C'
+
+W08 FAIL The input did not match the regular expression /^6 /. Input:
+
+'6.0 °C'
+
+W09 PASS
+W10 FAIL The input did not match the regular expression /\+2 °C/. Input:
+
+'2건 · 최근 전일 대비 +2.0 °C'
+
+Exit 1
+FINAL DISPLAY RUN
+W01 PASS
+W02 PASS
+W03 PASS
+W04 PASS
+W05 PASS
+W06 PASS
+W07 PASS
+W08 PASS
+W09 PASS
+W10 PASS
+Exit 0
